@@ -1,0 +1,11 @@
+2026-12-16 09:00:11 R1 %SYS-5-CONFIG_I: Configured from console by admin
+2026-12-16 09:14:02 R1 %LINK-3-UPDOWN: Interface GigabitEthernet0/1, changed state to down
+2026-12-16 09:14:03 R1 %LINEPROTO-5-UPDOWN: Line protocol on GigabitEthernet0/1, changed state to down
+2026-12-16 09:20:45 SW1 %SEC_LOGIN-4-LOGIN_FAILED: Login failed for user guest from 192.0.2.15
+2026-12-16 09:21:10 SW1 %SEC_LOGIN-4-LOGIN_FAILED: Login failed for user guest from 192.0.2.15
+2026-12-16 09:35:27 R1 %OSPF-5-ADJCHG: Neighbor 192.0.2.2 from FULL to DOWN
+2026-12-16 09:41:00 R2 %SYS-2-MALLOCFAIL: Memory allocation of 65536 bytes failed
+2026-12-16 09:52:18 R1 %LINK-3-UPDOWN: Interface GigabitEthernet0/1, changed state to up
+2026-12-16 10:05:33 SW1 %ENVMON-1-FAN: Fan 2 has failed
+2026-12-16 10:10:00 R2 %SYS-6-LOGOUT: User admin has logged out
+this line is broken on purpose
